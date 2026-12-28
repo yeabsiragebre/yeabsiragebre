@@ -157,12 +157,12 @@
 
           <rect x="245" y="141" width="575" height="12"
                 rx="6" fill="#0B0A08" stroke="#1B1710" stroke-width="1"/>
-          <rect x="245" y="141" width="471" height="12"
+          <rect x="245" y="141" width="472" height="12"
                 rx="6" fill="#D4AF37" filter="url(#glow)"/>
-          <rect x="245" y="141" width="471" height="3"
+          <rect x="245" y="141" width="472" height="3"
                 rx="1.5" fill="#FFFFFF" opacity=".10"/>
 
-          <circle cx="716" cy="147" r="3.2" fill="#D4AF37"
+          <circle cx="717" cy="147" r="3.2" fill="#D4AF37"
                   filter="url(#tinyGlow)" class="pulse"
                   style="animation-delay:0.0s"/>
           <line x1="388.75" y1="156"
